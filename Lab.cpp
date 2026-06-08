@@ -8,5 +8,6 @@ int main()
 {
 	string file = "books.json";
 	vector<Book> books = readJson(file);
+	cout << "Buy";
 	return 0;
 }
