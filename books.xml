@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+ <book>
+      <title>Crime and Punishment</title>
+      <author>Fyodor Dostoevsky</author>
+      <genre>novel</genre>
+      <year>1866</year>
+      <pages>672</pages>
+      <price>890</price>
+   </book>
+    <book>
+      <title>Anna Karenina</title>
+      <author>Leo Tolstoy</author>
+      <genre>novel</genre>
+      <year>1877</year>
+     <pages>864</pages>
+      <price>1100</price>
+    </book>
+    <book>
+      <title>War and Peace</title>
+      <author>Leo Tolstoy</author>
+      <genre>novel</genre>
+      <year>1869</year>
+      <pages>1225</pages>
+      <price>1250</price>
+   </book>
+    <book>
+      <title>Eugene Onegin</title>
+      <author>Alexander Pushkin</author>
+      <genre>poetry</genre>
+      <year>1833</year>
+      <pages>288</pages>
+      <price>650</price>
+    </book>
+    <book>
+      <title>The Master and Margarita</title>
+     <author>Mikhail Bulgakov</author>
+      <genre>fantasy</genre>
+     <year>1967</year>
+      <pages>480</pages>
+      <price>950</price>
+    </book>
+    <book>
+      <title>Dead Souls</title>
+      <author>Nikolai Gogol</author>
+     <genre>satire</genre>
+      <year>1842</year>
+      <pages>432</pages>
+      <price>750</price>
+    </book>
+    <book>
+      <title>Doctor Zhivago</title>
+      <author>Boris Pasternak</author>
+      <genre>novel</genre>
+     <year>1957</year>
+      <pages>720</pages>
+      <price>1050</price>
+    </book>
+    <book>
+      <title>Oblomov</title>
+      <author>Ivan Goncharov</author>
+      <genre>novel</genre>
+      <year>1859</year>
+      <pages>608</pages>
+      <price>820</price>
+    </book>
+</library>

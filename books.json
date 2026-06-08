@@ -1,0 +1,68 @@
+{
+  "books": [
+    {
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "genre": "novel",
+      "year": "1866",
+      "pages": "672",
+      "price": "890"
+    },
+    {
+      "title": "Anna Karenina",
+      "author": "Leo Tolstoy",
+      "genre": "novel",
+      "year": "1877",
+      "pages": "864",
+      "price": "1100"
+    },
+    {
+      "title": "War and Peace",
+      "author": "Leo Tolstoy",
+      "genre": "novel",
+      "year": "1869",
+      "pages": "1225",
+      "price": "1250"
+    },
+    {
+      "title": "Eugene Onegin",
+      "author": "Alexander Pushkin",
+      "genre": "poetry",
+      "year": "1833",
+      "pages": "288",
+      "price": "650"
+    },
+    {
+      "title": "The Master and Margarita",
+      "author": "Mikhail Bulgakov",
+      "genre": "fantasy",
+      "year": "1967",
+      "pages": "480",
+      "price": "950"
+    },
+    {
+      "title": "Dead Souls",
+      "author": "Nikolai Gogol",
+      "genre": "satire",
+      "year": "1842",
+      "pages": "432",
+      "price": "750"
+    },
+    {
+      "title": "Doctor Zhivago",
+      "author": "Boris Pasternak",
+      "genre": "novel",
+      "year": "1957",
+      "pages": "720",
+      "price": "1050"
+    },
+    {
+      "title": "Oblomov",
+      "author": "Ivan Goncharov",
+      "genre": "novel",
+      "year": "1859",
+      "pages": "608",
+      "price": "820"
+    }
+  ]
+}
